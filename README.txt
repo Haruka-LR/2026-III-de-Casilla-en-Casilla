@@ -100,6 +100,8 @@ El sitio estará disponible en http://127.0.0.1:8000/
 
 - Los archivos estáticos (CSS, JS, imágenes) están en `game/static/` y `usuarios/static/`.
 - Las plantillas HTML están en `game/templates/`, `usuarios/templates/` y `preguntas/templates/`.
+- Las fuentes, estilos y scripts de la interfaz se sirven desde archivos estáticos locales; la interfaz no depende de CDNs ni de Google Fonts.
+- La aplicación sigue necesitando el servidor Django para procesar vistas y lógica. Si se publica en internet, configura el servidor para servir los archivos estáticos de Django.
 
 ---
 
